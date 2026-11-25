@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0f172b">
+<title>Study App</title>
+<link rel="stylesheet" href="app/styles.css">
+</head>
+<body>
+<div id="app"><p style="padding:40px;color:#94a3b8;font-family:system-ui">Loading…</p></div>
+<noscript><p style="padding:40px;color:#e2e8f0;font-family:system-ui">Study App needs JavaScript turned on.</p></noscript>
+
+<!-- Classic scripts (not modules) so the app works when opened straight from disk. Order matters. -->
+<script src="app/util.js"></script>
+<script src="app/engine.js"></script>
+<script src="app/store.js"></script>
+<script src="app/packs.js"></script>
+<script src="packs/manifest.js"></script>
+<script src="app/views/home.js"></script>
+<script src="app/views/pack.js"></script>
+<script src="app/views/quiz.js"></script>
+<script src="app/views/settings.js"></script>
+<script src="app/main.js"></script>
+</body>
+</html>
